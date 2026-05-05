@@ -1,0 +1,26 @@
+# 自动点击刷课程序 - 默认配置
+# 修改此文件后重新启动程序即可生效
+
+# 检测间隔（秒）：每隔多久检测一次是否需要点击
+poll_interval: 5
+
+# 点击后等待时间（秒）：点击后等待视频开始播放的时间
+click_delay: 2
+
+# 图像匹配阈值（0.0 ~ 1.0）：越高越严格，建议 0.75 ~ 0.85
+match_threshold: 0.8
+
+# 目标窗口标题关键字（为空则启动时手动选择窗口）
+target_window_title: ""
+
+# 最大循环次数（0 = 无限循环）
+max_cycles: 0
+
+# 点击类型：single 或 double
+click_type: single
+
+# 模板图片目录（相对于程序根目录）
+template_dir: "templates"
+
+# 是否启用调试模式（保存每次截图到 debug/ 目录）
+debug_mode: false
